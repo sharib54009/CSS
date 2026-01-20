@@ -1,0 +1,38 @@
+#navbar {
+     background-color: rgba(0, 0, 0, 0.612);
+}
+#navbar ul {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 0;
+    padding: 0;
+}  
+#navbar a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.685);
+}
+#navbar li {
+    list-style-type: none;
+    background-color: none;
+    display :inline-block;
+    
+}
+#outer {
+    height: 400px;
+    width: 400px;
+    background-color: rgba(127, 255, 204, 0.7);
+    display: flex;
+    justify-content: center; /* horizontal centering */
+    align-items: center;     /* vertical centering */
+    border: 2px solid black; 
+    position: fixed;
+    top: 50px;
+    margin-left: 425px;
+}
+
+#inner {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(255, 50, 50); 
+    border: 2px solid black; 
+}

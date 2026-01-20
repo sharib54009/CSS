@@ -1,0 +1,18 @@
+div {
+    height : 100px;
+    width : 100px;
+    background-color : red;
+    border-radius : 50%;
+    text-align : center;
+    border : 5px,solid, black;  
+    display: flex;
+    justify-content: center;
+     align-items: center;
+    
+}
+#a { 
+     background-color : yellow;
+}
+#b {
+     background-color : green;
+}

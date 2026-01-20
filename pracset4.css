@@ -1,0 +1,8 @@
+div {
+    height : 100px;
+    width : 100px;
+    background: blue;
+   position : sticky;
+   top : 0px;
+   right: 0;
+}
