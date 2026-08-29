@@ -23,6 +23,9 @@ This repository contains CSS files created for learning and practicing CSS conce
 ## Purpose
 - Practice CSS fundamentals
 - Improve styling and layout skills
+  
+##Future Improvements
+- going to learn tailwind
 
 ## Author
 Sharib
