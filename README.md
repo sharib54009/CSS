@@ -16,11 +16,9 @@ This repository contains CSS files created for learning and practicing CSS conce
 3. Link the CSS file to an HTML file
 4. Open the HTML file in a browser
 
-## Project Structure
-- `style.css` – main CSS file
-- `index.html` – demo HTML file (if included)
-
-
+  
+##Future Improvements
+- going to learn tailwind
 
 ## Author
 Sharib
