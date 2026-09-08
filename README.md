@@ -20,12 +20,7 @@ This repository contains CSS files created for learning and practicing CSS conce
 - `style.css` – main CSS file
 - `index.html` – demo HTML file (if included)
 
-## Purpose
-- Practice CSS fundamentals
-- Improve styling and layout skills
-  
-##Future Improvements
-- going to learn tailwind
+
 
 ## Author
 Sharib
